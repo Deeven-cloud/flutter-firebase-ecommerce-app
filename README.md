@@ -1,17 +1,23 @@
-# myapp
+# Flutter Firebase E-Commerce App
 
-A new Flutter project.
+A full-featured e-commerce mobile app built using Flutter and Firebase.
 
-## Getting Started
+## Features
+- User Authentication
+- Product listing
+- Add to cart
+- Order management
+- Admin product upload
+- Firebase Firestore integration
 
-This project is a starting point for a Flutter application.
+## Tech Stack
+Flutter
+Firebase Authentication
+Cloud Firestore
+Provider State Management
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Installation
+git clone https://github.com/Deeven-cloud/flutter-firebase-ecommerce-app.git
+cd flutter-firebase-ecommerce-app
+flutter pub get
+flutter run
